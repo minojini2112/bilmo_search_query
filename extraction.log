@@ -1,0 +1,40 @@
+2025-11-23 18:59:18,169 - __main__ - INFO - ================================================================================
+2025-11-23 18:59:18,169 - __main__ - INFO - Starting Search Query Strategy Extraction
+2025-11-23 18:59:18,169 - __main__ - INFO - ================================================================================
+2025-11-23 18:59:18,169 - __main__ - INFO - Step 1: Reading URLs from urls.txt
+2025-11-23 18:59:18,170 - url_reader - INFO - Read 20 valid URLs from urls.txt
+2025-11-23 18:59:18,170 - __main__ - INFO - ✓ Successfully read 20 URLs from file
+2025-11-23 18:59:18,170 - __main__ - INFO - Step 2: Fetching HTML content for 20 URLs
+2025-11-23 18:59:18,170 - html_retrieval - INFO - Processing batch 1 (20 URLs)
+2025-11-23 18:59:18,171 - html_retrieval - INFO - Sending 20 URLs to API: https://urltohtml-production.up.railway.app/api/v1/fetch-batch
+2025-11-23 19:07:41,343 - html_retrieval - INFO - Batch complete: 20/20 successful (0.00%)
+2025-11-23 19:07:41,348 - __main__ - INFO - ✓ Successfully fetched 20 HTML pages
+2025-11-23 19:07:41,350 - __main__ - INFO - Step 3: Analyzing HTML for search strategies
+2025-11-23 19:07:41,540 - __main__ - INFO - ✓ [1/20] Found 21 strategy(ies) for https://www.amazon.in
+2025-11-23 19:07:41,736 - __main__ - INFO - ✓ [2/20] Found 365 strategy(ies) for https://www.flipkart.com
+2025-11-23 19:07:41,820 - __main__ - INFO - ✓ [3/20] Found 10 strategy(ies) for https://www.shopclues.com
+2025-11-23 19:07:41,855 - __main__ - INFO - ✓ [4/20] Found 82 strategy(ies) for https://www.paytmmall.com
+2025-11-23 19:07:41,931 - __main__ - INFO - ✓ [5/20] Found 10 strategy(ies) for https://www.limeroad.com
+2025-11-23 19:07:43,993 - __main__ - INFO - ✓ [6/20] Found 28 strategy(ies) for https://www.vijaysales.com
+2025-11-23 19:07:44,233 - __main__ - INFO - ✓ [7/20] Found 95 strategy(ies) for https://www.myntra.com
+2025-11-23 19:07:44,363 - __main__ - INFO - ✓ [12/20] Found 34 strategy(ies) for https://www.reliancedigital.in
+2025-11-23 19:07:44,519 - __main__ - INFO - ✓ [13/20] Found 2 strategy(ies) for https://www.shopify.com
+2025-11-23 19:07:44,696 - __main__ - INFO - ✓ [14/20] Found 8 strategy(ies) for https://www.nykaa.com
+2025-11-23 19:07:44,961 - __main__ - INFO - ✓ [15/20] Found 1 strategy(ies) for https://www.ajio.com
+2025-11-23 19:07:45,089 - __main__ - INFO - ✓ [18/20] Found 57 strategy(ies) for https://www.firstcry.com
+2025-11-23 19:07:45,260 - __main__ - INFO - ✓ [19/20] Found 228 strategy(ies) for https://www.zivame.com
+2025-11-23 19:07:45,358 - __main__ - INFO - ✓ [20/20] Found 1 strategy(ies) for https://www.croma.com
+2025-11-23 19:07:45,359 - __main__ - INFO - Analysis complete: 20 successful, 0 failed
+2025-11-23 19:07:45,359 - __main__ - INFO - Step 4: Formatting and saving results
+2025-11-23 19:07:45,400 - output_formatter - INFO - Results saved to results.json
+2025-11-23 19:07:45,418 - output_formatter - INFO - Report saved to results_report.txt
+2025-11-23 19:07:45,421 - __main__ - INFO - ✓ Results saved successfully
+2025-11-23 19:07:45,423 - __main__ - INFO - ================================================================================
+2025-11-23 19:07:45,424 - __main__ - INFO - PROCESSING COMPLETE
+2025-11-23 19:07:45,426 - __main__ - INFO - ================================================================================
+2025-11-23 19:07:45,426 - __main__ - INFO - Total URLs analyzed: 20
+2025-11-23 19:07:45,428 - __main__ - INFO - URLs with strategies found: 14
+2025-11-23 19:07:45,429 - __main__ - INFO - Total strategies found: 942
+2025-11-23 19:07:45,430 - __main__ - INFO - Results saved to: results.json
+2025-11-23 19:07:45,430 - __main__ - INFO - Log file: extraction.log
+2025-11-23 19:07:45,431 - __main__ - INFO - ================================================================================
